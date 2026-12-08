@@ -1,0 +1,18 @@
+i-Susuan — bina APK melalui GitHub Actions
+
+Aplikasi ini menggunakan internet untuk membuka laman:
+https://lucent-syrniki-bf68cf.netlify.app/
+
+Cara mendapatkan APK tanpa memasang Android Studio:
+1. Muat naik keseluruhan kandungan folder projek ini ke sebuah repositori GitHub baharu.
+2. Pastikan fail .github/workflows/build-apk.yml turut dimuat naik.
+3. Buka tab Actions dalam repositori GitHub.
+4. Pilih "Build i-Susuan APK", kemudian tekan "Run workflow".
+5. Tunggu sehingga proses selesai.
+6. Buka hasil workflow dan muat turun artifact bernama "i-Susuan-debug-apk".
+7. Ekstrak ZIP artifact tersebut untuk mendapatkan app-debug.apk.
+
+Nota:
+- Ini menghasilkan APK debug untuk pemasangan dan ujian.
+- APK memerlukan internet kerana laman dimuatkan daripada Netlify.
+- Untuk penerbitan Google Play, bina release APK/AAB dan tandatangan dengan kunci penerbitan sendiri.
